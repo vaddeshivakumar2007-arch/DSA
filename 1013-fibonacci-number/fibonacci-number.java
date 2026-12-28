@@ -10,6 +10,6 @@ class Solution {
             a = b;
             b = c;
         }
-        return b;
+        return c;
     }
 }
